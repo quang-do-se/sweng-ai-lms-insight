@@ -1,0 +1,6 @@
+flowchart LR
+ A["AT administrator<br/>Gradio interface"] --> B["Read-only<br/>investigation"]
+ B --> C["Mock HTTP APIs<br/>Canvas · AT logs · ODIN"]
+ C --> D["Rule-based<br/>evidence comparison"]
+ D --> E["Timeline, hypotheses<br/>and next checks"]
+ D -.-> F["Optional LLM<br/>explanation"]
